@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-ping-bundle
+      name: '@local/dsh-ping-bundle'
+      config: {}
